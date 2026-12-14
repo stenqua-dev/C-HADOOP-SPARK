@@ -1,0 +1,5 @@
+# Données téléchargées (~1 Go) et journaux Spark : ne pas versionner
+data/pageviews/
+data/spark-events/*
+!data/spark-events/.gitkeep
+*.part

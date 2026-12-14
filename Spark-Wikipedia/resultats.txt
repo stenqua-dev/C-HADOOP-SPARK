@@ -1,0 +1,50 @@
+===== Wikipédia FR, 20261101 =====
+Q1. Pages distinctes : 1 208 051
+Q2. Vues au total    : 17 403 080
+Q3. Top 10 des articles :
+   1. Florence_Arthaud                                   371 289
+   2. Olivier_de_Kersauson                                57 441
+   3. Vianney                                             40 305
+   4. Flo_(film)                                          37 461
+   5. Gabby_Williams                                      33 661
+   6. Route_du_Rhum                                       33 596
+   7. Laurent_Bourgnon                                    32 463
+   8. Rebecca_(film,_1940)                                31 640
+   9. Christine_Lagarde                                   25 547
+  10. Stéphane_Caillard                                   24 647
+Q4. Vues par nombre de mots du titre :
+    1 mot(s) :      2 601 472
+    2 mot(s) :      9 365 849
+    3 mot(s) :      2 649 563
+    4 mot(s) :      1 270 838
+    5 mot(s) :        770 307
+    6 mot(s) :        336 671
+    7 mot(s) :        194 321
+    8 mot(s) :         86 121
+    9 mot(s) :         73 708
+   10 mot(s) :         24 422
+   11 mot(s) :         16 481
+   12 mot(s) :          5 888
+   13 mot(s) :          3 612
+   14 mot(s) :          1 817
+   15 mot(s) :            834
+   16 mot(s) :            450
+   17 mot(s) :            354
+   18 mot(s) :             99
+   19 mot(s) :             63
+   20 mot(s) :             34
+   21 mot(s) :             26
+   22 mot(s) :             20
+   23 mot(s) :             20
+   24 mot(s) :              5
+   25 mot(s) :              4
+   26 mot(s) :             68
+   27 mot(s) :             19
+   29 mot(s) :              6
+   30 mot(s) :              2
+   31 mot(s) :              1
+   32 mot(s) :              2
+   33 mot(s) :              2
+   36 mot(s) :              1
+
+Contrôle : la somme des groupes de Q4 = 17 403 080 = Q2.

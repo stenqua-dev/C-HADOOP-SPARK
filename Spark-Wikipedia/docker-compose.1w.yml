@@ -1,0 +1,47 @@
+# Cluster Spark minimal pour le TP crunch : 1 master + 1 worker + History Server.
+# Démarrer : docker compose -f docker-compose.1w.yml up -d
+# Arrêter  : docker compose -f docker-compose.1w.yml down
+services:
+  spark-master:
+    image: apache/spark:3.5.1
+    container_name: crunch-spark-master
+    hostname: spark-master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+    ports:
+      - "7077:7077"   # port de soumission au master
+      - "8081:8080"   # UI du master -> localhost:8081 (8080 est déjà pris par traefik/CVAT sur ce PC)
+      - "4040:4040"   # UI de l'application en cours (le driver tourne ici)
+    volumes:
+      - ./data:/work/data
+      - ./jobs:/work/jobs
+      - ./conf:/opt/spark/conf:ro
+
+  spark-worker-1:
+    image: apache/spark:3.5.1
+    container_name: crunch-spark-worker-1
+    hostname: spark-worker-1
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker
+             spark://spark-master:7077 --cores 2 --memory 2g
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+    depends_on:
+      - spark-master
+    volumes:
+      - ./data:/work/data
+      - ./jobs:/work/jobs
+      - ./conf:/opt/spark/conf:ro
+
+  spark-history:
+    image: apache/spark:3.5.1
+    container_name: crunch-spark-history
+    hostname: spark-history
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.history.HistoryServer
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+      SPARK_HISTORY_OPTS: "-Dspark.history.fs.logDirectory=file:/work/data/spark-events"
+    ports:
+      - "18080:18080"
+    volumes:
+      - ./data:/work/data
