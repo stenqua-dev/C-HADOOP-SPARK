@@ -1,0 +1,9 @@
+# Journaux Spark (~1 Go par exécution) : seul le dossier est versionné
+events/*
+!events/.gitkeep
+# Données d'entrée (375 Mo), non versionnées : seul le dossier est gardé
+data/*
+!data/.gitkeep
+notebooks/.ipynb_checkpoints/
+# Fichiers techniques de Spark
+*.crc
