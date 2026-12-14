@@ -55,11 +55,3 @@ Ouvrir http://localhost:8888, puis `notebooks/exercice_livraisons.ipynb` et lanc
 | 8.4 | Échecs : absent 8 697, accès impossible 1 372, refus 1 151 |
 | 9.9 | Les clients de 5 000 à 20 000 € font 48 % du chiffre d'affaires |
 
-### Choix d'interprétation
-
-- **5.4** : avec la marge d'une minute, un événement pourrait tomber dans deux livraisons voisines ; il est rattaché à la plus proche. En pratique, aucun cas.
-- **5.9** : « livraisons signées » = nombre d'événements `livree` (commandes remises).
-- **7.x** : le chiffre d'affaires compte toutes les commandes passées, y compris celles retournées ensuite.
-- **8.2** : la part est donnée sur les commandes du mois et sur les seules commandes livrées.
-- **9.4** : commune au centre le plus proche (`communes.csv`). **10.2** : la carte place chaque signature dans le contour exact de sa commune (`communes.geojson`).
-- **11.1** n'existe pas dans l'énoncé : la cellule ajoutée sauvegarde les tables en Parquet. **11.2** : proposition de collections MongoDB (`commandes`, `clients`, `tournees`, `vehicules`/`entrepots`) en fin de notebook.
