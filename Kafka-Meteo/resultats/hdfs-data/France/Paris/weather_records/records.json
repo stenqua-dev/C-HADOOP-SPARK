@@ -1,0 +1,29 @@
+{
+  "country": "France",
+  "city": "Paris",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2019-07-25",
+    "temperature_max": 40.7
+  },
+  "jour_plus_froid": {
+    "date": "2018-02-08",
+    "temperature_min": -10.2
+  },
+  "rafale_plus_forte": {
+    "heure": "2018-01-03T04:00",
+    "rafale_ms": 28.8
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2016-05-27",
+    "fin": "2016-06-02",
+    "cumul_mm": 93.7
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2016-05",
+    "cumul_mm": 170.3
+  }
+}

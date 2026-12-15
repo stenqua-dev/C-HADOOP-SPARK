@@ -1,0 +1,29 @@
+{
+  "country": "Australia",
+  "city": "Alice Springs",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2019-12-25",
+    "temperature_max": 45.0
+  },
+  "jour_plus_froid": {
+    "date": "2024-07-03",
+    "temperature_min": -1.5
+  },
+  "rafale_plus_forte": {
+    "heure": "2024-11-23T08:00",
+    "rafale_ms": 22.5
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2024-03-20",
+    "fin": "2024-03-26",
+    "cumul_mm": 130.5
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2023-01",
+    "cumul_mm": 228.4
+  }
+}

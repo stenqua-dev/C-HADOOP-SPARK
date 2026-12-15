@@ -1,0 +1,3 @@
+{"event_time": "2026-12-15T13:45:15Z", "city": "Madrid", "country": "Spain", "month": 12, "variable": "temperature", "observed_value": 11.9, "expected_value": 6.75, "threshold": 5.0, "is_anomaly": true, "anomaly_type": "heat_wave"}
+{"event_time": "2026-12-15T13:46:17Z", "city": "Madrid", "country": "Spain", "month": 12, "variable": "temperature", "observed_value": 11.9, "expected_value": 6.75, "threshold": 5.0, "is_anomaly": true, "anomaly_type": "heat_wave"}
+{"event_time": "2026-12-15T13:47:19Z", "city": "Madrid", "country": "Spain", "month": 12, "variable": "temperature", "observed_value": 11.9, "expected_value": 6.75, "threshold": 5.0, "is_anomaly": true, "anomaly_type": "heat_wave"}

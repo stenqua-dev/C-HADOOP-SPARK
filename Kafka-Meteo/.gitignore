@@ -1,0 +1,5 @@
+work/checkpoints/*
+!work/checkpoints/.gitkeep
+work/export/
+.ipynb_checkpoints/
+__pycache__/

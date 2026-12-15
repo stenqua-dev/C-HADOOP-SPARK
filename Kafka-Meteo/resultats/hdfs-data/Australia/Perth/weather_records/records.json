@@ -1,0 +1,29 @@
+{
+  "country": "Australia",
+  "city": "Perth",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2024-02-19",
+    "temperature_max": 44.3
+  },
+  "jour_plus_froid": {
+    "date": "2023-06-26",
+    "temperature_min": 3.4
+  },
+  "rafale_plus_forte": {
+    "heure": "2021-07-26T11:00",
+    "rafale_ms": 35.2
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2025-05-29",
+    "fin": "2025-06-04",
+    "cumul_mm": 192.2
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2025-08",
+    "cumul_mm": 226.8
+  }
+}

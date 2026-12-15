@@ -1,0 +1,7 @@
+topic weather_stream : créé (3 partitions)
+topic weather_transformed : créé (3 partitions)
+topic weather_aggregates : créé (3 partitions)
+topic weather_history_raw : créé (3 partitions)
+topic weather_records : créé (3 partitions)
+topic weather_anomalies : créé (3 partitions)
+envoyé {'msg': 'Hello Kafka'} -> weather_stream, partition 2, offset 0

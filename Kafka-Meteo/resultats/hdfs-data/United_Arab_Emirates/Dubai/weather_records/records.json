@@ -1,0 +1,29 @@
+{
+  "country": "United Arab Emirates",
+  "city": "Dubai",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2024-06-24",
+    "temperature_max": 47.9
+  },
+  "jour_plus_froid": {
+    "date": "2021-01-09",
+    "temperature_min": 7.9
+  },
+  "rafale_plus_forte": {
+    "heure": "2017-02-03T13:00",
+    "rafale_ms": 22.2
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2020-01-09",
+    "fin": "2020-01-15",
+    "cumul_mm": 136.7
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2020-01",
+    "cumul_mm": 144.0
+  }
+}

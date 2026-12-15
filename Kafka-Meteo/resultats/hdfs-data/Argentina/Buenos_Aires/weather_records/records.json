@@ -1,0 +1,29 @@
+{
+  "country": "Argentina",
+  "city": "Buenos Aires",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2022-01-14",
+    "temperature_max": 38.9
+  },
+  "jour_plus_froid": {
+    "date": "2024-07-06",
+    "temperature_min": -1.4
+  },
+  "rafale_plus_forte": {
+    "heure": "2020-12-19T20:00",
+    "rafale_ms": 26.6
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2024-03-08",
+    "fin": "2024-03-14",
+    "cumul_mm": 163.1
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2016-04",
+    "cumul_mm": 287.2
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "country": "Iceland",
+  "city": "Reykjavik",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2018-07-29",
+    "temperature_max": 21.2
+  },
+  "jour_plus_froid": {
+    "date": "2016-01-31",
+    "temperature_min": -16.8
+  },
+  "rafale_plus_forte": {
+    "heure": "2022-02-07T05:00",
+    "rafale_ms": 36.0
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2024-11-03",
+    "fin": "2024-11-09",
+    "cumul_mm": 128.0
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2022-03",
+    "cumul_mm": 294.1
+  }
+}

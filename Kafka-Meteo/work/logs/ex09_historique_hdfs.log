@@ -1,0 +1,100 @@
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+	found commons-logging#commons-logging;1.1.3 in central
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.0 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.0 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.3 from central in [default]
+26/12/15 13:26:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/15 13:26:04 INFO SparkContext: Running Spark version 3.5.0
+26/12/15 13:26:04 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/15 13:26:04 INFO SparkContext: Java version 17.0.8.1
+26/12/15 13:26:04 INFO ResourceUtils: ==============================================================
+26/12/15 13:26:04 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/15 13:26:04 INFO ResourceUtils: ==============================================================
+26/12/15 13:26:04 INFO SparkContext: Submitted application: ex09_historique_hdfs
+26/12/15 13:26:04 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/15 13:26:04 INFO ResourceProfile: Limiting resource is cpu
+26/12/15 13:26:04 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/15 13:26:04 INFO SecurityManager: Changing view acls to: jovyan
+26/12/15 13:26:04 INFO SecurityManager: Changing modify acls to: jovyan
+26/12/15 13:26:04 INFO SecurityManager: Changing view acls groups to: 
+26/12/15 13:26:04 INFO SecurityManager: Changing modify acls groups to: 
+26/12/15 13:26:04 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: jovyan; groups with view permissions: EMPTY; users with modify permissions: jovyan; groups with modify permissions: EMPTY
+26/12/15 13:26:04 INFO Utils: Successfully started service 'sparkDriver' on port 44507.
+26/12/15 13:26:05 INFO SparkEnv: Registering MapOutputTracker
+26/12/15 13:26:05 INFO SparkEnv: Registering BlockManagerMaster
+26/12/15 13:26:05 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/15 13:26:05 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/15 13:26:05 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/15 13:26:05 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-e2429ed9-78fb-404c-890e-46cfc96a93a3
+26/12/15 13:26:05 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/15 13:26:05 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/15 13:26:05 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/15 13:26:05 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/12/15 13:26:05 WARN Utils: Service 'SparkUI' could not bind on port 4041. Attempting port 4042.
+26/12/15 13:26:05 INFO Utils: Successfully started service 'SparkUI' on port 4042.
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:44507/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:44507/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://pyspark-notebook:44507/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://pyspark-notebook:44507/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://pyspark-notebook:44507/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://pyspark-notebook:44507/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar at spark://pyspark-notebook:44507/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar at spark://pyspark-notebook:44507/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://pyspark-notebook:44507/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://pyspark-notebook:44507/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar at spark://pyspark-notebook:44507/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:44507/files/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:44507/files/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://pyspark-notebook:44507/files/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.apache.kafka_kafka-clients-3.4.1.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://pyspark-notebook:44507/files/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://pyspark-notebook:44507/files/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.apache.commons_commons-pool2-2.11.1.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://pyspark-notebook:44507/files/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar at spark://pyspark-notebook:44507/files/org.lz4_lz4-java-1.8.0.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.lz4_lz4-java-1.8.0.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar at spark://pyspark-notebook:44507/files/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.xerial.snappy_snappy-java-1.1.10.3.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://pyspark-notebook:44507/files/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.slf4j_slf4j-api-2.0.7.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.slf4j_slf4j-api-2.0.7.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://pyspark-notebook:44507/files/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/12/15 13:26:05 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar at spark://pyspark-notebook:44507/files/commons-logging_commons-logging-1.1.3.jar with timestamp 1797341164425
+26/12/15 13:26:05 INFO Utils: Copying /home/jovyan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar to /tmp/spark-ac44fd8c-5657-46e4-82c0-58d55b628085/userFiles-855a8521-9f99-4e16-b363-cc906d490245/commons-logging_commons-logging-1.1.3.jar
+26/12/15 13:26:05 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/15 13:26:05 INFO TransportClientFactory: Successfully created connection to spark-master/172.21.0.8:7077 after 25 ms (0 ms spent in bootstraps)
+26/12/15 13:26:05 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261215132605-0002
+26/12/15 13:26:05 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261215132605-0002/0 on worker-20261215131728-172.21.0.9-44067 (172.21.0.9:44067) with 2 core(s)
+26/12/15 13:26:05 INFO StandaloneSchedulerBackend: Granted executor ID app-20261215132605-0002/0 on hostPort 172.21.0.9:44067 with 2 core(s), 1024.0 MiB RAM
+26/12/15 13:26:05 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44217.
+26/12/15 13:26:05 INFO NettyBlockTransferService: Server created on pyspark-notebook:44217
+26/12/15 13:26:05 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/15 13:26:05 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, pyspark-notebook, 44217, None)
+26/12/15 13:26:05 INFO BlockManagerMasterEndpoint: Registering block manager pyspark-notebook:44217 with 434.4 MiB RAM, BlockManagerId(driver, pyspark-notebook, 44217, None)
+26/12/15 13:26:05 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, pyspark-notebook, 44217, None)
+26/12/15 13:26:05 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, pyspark-notebook, 44217, None)
+26/12/15 13:26:05 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261215132605-0002/0 is now RUNNING
+26/12/15 13:26:05 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/15 13:26:09 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+Buenos Aires     87672 heures -> hdfs://namenode:9000/hdfs-data/Argentina/Buenos_Aires/weather_history_raw
+Alice Springs    87672 heures -> hdfs://namenode:9000/hdfs-data/Australia/Alice_Springs/weather_history_raw
+Perth            87672 heures -> hdfs://namenode:9000/hdfs-data/Australia/Perth/weather_history_raw
+Punta Arenas     87672 heures -> hdfs://namenode:9000/hdfs-data/Chile/Punta_Arenas/weather_history_raw
+Marseille        87672 heures -> hdfs://namenode:9000/hdfs-data/France/Marseille/weather_history_raw
+Paris            87672 heures -> hdfs://namenode:9000/hdfs-data/France/Paris/weather_history_raw
+Reykjavik        87672 heures -> hdfs://namenode:9000/hdfs-data/Iceland/Reykjavik/weather_history_raw
+Wellington       87672 heures -> hdfs://namenode:9000/hdfs-data/New_Zealand/Wellington/weather_history_raw
+Madrid           87672 heures -> hdfs://namenode:9000/hdfs-data/Spain/Madrid/weather_history_raw
+Dubai            87672 heures -> hdfs://namenode:9000/hdfs-data/United_Arab_Emirates/Dubai/weather_history_raw

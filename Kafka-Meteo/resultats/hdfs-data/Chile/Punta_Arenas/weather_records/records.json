@@ -1,0 +1,29 @@
+{
+  "country": "Chile",
+  "city": "Punta Arenas",
+  "periode_analysee": {
+    "debut": "2016-01-01",
+    "fin": "2025-12-31"
+  },
+  "jour_plus_chaud": {
+    "date": "2019-02-04",
+    "temperature_max": 26.7
+  },
+  "jour_plus_froid": {
+    "date": "2024-06-21",
+    "temperature_min": -9.0
+  },
+  "rafale_plus_forte": {
+    "heure": "2019-04-12T23:00",
+    "rafale_ms": 37.1
+  },
+  "periode_plus_pluvieuse_7j": {
+    "debut": "2025-05-06",
+    "fin": "2025-05-12",
+    "cumul_mm": 75.3
+  },
+  "mois_plus_pluvieux": {
+    "mois": "2018-04",
+    "cumul_mm": 137.7
+  }
+}

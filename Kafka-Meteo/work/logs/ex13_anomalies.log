@@ -1,0 +1,203 @@
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+	found commons-logging#commons-logging;1.1.3 in central
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.0 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.0 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.3 from central in [default]
+26/12/15 13:29:01 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/15 13:29:02 INFO SparkContext: Running Spark version 3.5.0
+26/12/15 13:29:02 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/15 13:29:02 INFO SparkContext: Java version 17.0.8.1
+26/12/15 13:29:02 INFO ResourceUtils: ==============================================================
+26/12/15 13:29:02 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/15 13:29:02 INFO ResourceUtils: ==============================================================
+26/12/15 13:29:02 INFO SparkContext: Submitted application: ex13_anomalies
+26/12/15 13:29:02 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/15 13:29:02 INFO ResourceProfile: Limiting resource is cpu
+26/12/15 13:29:02 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/15 13:29:02 INFO SecurityManager: Changing view acls to: jovyan
+26/12/15 13:29:02 INFO SecurityManager: Changing modify acls to: jovyan
+26/12/15 13:29:02 INFO SecurityManager: Changing view acls groups to: 
+26/12/15 13:29:02 INFO SecurityManager: Changing modify acls groups to: 
+26/12/15 13:29:02 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: jovyan; groups with view permissions: EMPTY; users with modify permissions: jovyan; groups with modify permissions: EMPTY
+26/12/15 13:29:02 INFO Utils: Successfully started service 'sparkDriver' on port 36655.
+26/12/15 13:29:02 INFO SparkEnv: Registering MapOutputTracker
+26/12/15 13:29:03 INFO SparkEnv: Registering BlockManagerMaster
+26/12/15 13:29:03 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/15 13:29:03 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/15 13:29:03 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/15 13:29:03 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-069d1353-5b11-450b-8272-a04a0c7bb958
+26/12/15 13:29:03 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/15 13:29:03 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/15 13:29:03 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/15 13:29:03 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/12/15 13:29:03 WARN Utils: Service 'SparkUI' could not bind on port 4041. Attempting port 4042.
+26/12/15 13:29:03 INFO Utils: Successfully started service 'SparkUI' on port 4042.
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:36655/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:36655/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://pyspark-notebook:36655/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://pyspark-notebook:36655/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://pyspark-notebook:36655/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://pyspark-notebook:36655/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar at spark://pyspark-notebook:36655/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar at spark://pyspark-notebook:36655/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://pyspark-notebook:36655/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://pyspark-notebook:36655/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added JAR file:///home/jovyan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar at spark://pyspark-notebook:36655/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:36655/files/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.apache.spark_spark-sql-kafka-0-10_2.12-3.5.0.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar at spark://pyspark-notebook:36655/files/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.apache.spark_spark-token-provider-kafka-0-10_2.12-3.5.0.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://pyspark-notebook:36655/files/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.apache.kafka_kafka-clients-3.4.1.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://pyspark-notebook:36655/files/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/com.google.code.findbugs_jsr305-3.0.0.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://pyspark-notebook:36655/files/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.commons_commons-pool2-2.11.1.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.apache.commons_commons-pool2-2.11.1.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://pyspark-notebook:36655/files/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar at spark://pyspark-notebook:36655/files/org.lz4_lz4-java-1.8.0.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.lz4_lz4-java-1.8.0.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar at spark://pyspark-notebook:36655/files/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.xerial.snappy_snappy-java-1.1.10.3.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://pyspark-notebook:36655/files/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.slf4j_slf4j-api-2.0.7.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.slf4j_slf4j-api-2.0.7.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://pyspark-notebook:36655/files/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+26/12/15 13:29:03 INFO SparkContext: Added file file:///home/jovyan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar at spark://pyspark-notebook:36655/files/commons-logging_commons-logging-1.1.3.jar with timestamp 1797341342615
+26/12/15 13:29:03 INFO Utils: Copying /home/jovyan/.ivy2/jars/commons-logging_commons-logging-1.1.3.jar to /tmp/spark-1a3447e8-40b9-451e-811a-0943c445af49/userFiles-0527561e-1bfe-486f-bfba-6dcd5795d571/commons-logging_commons-logging-1.1.3.jar
+26/12/15 13:29:03 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/15 13:29:03 INFO TransportClientFactory: Successfully created connection to spark-master/172.21.0.8:7077 after 30 ms (0 ms spent in bootstraps)
+26/12/15 13:29:03 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261215132903-0006
+26/12/15 13:29:03 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261215132903-0006/0 on worker-20261215131728-172.21.0.9-44067 (172.21.0.9:44067) with 1 core(s)
+26/12/15 13:29:03 INFO StandaloneSchedulerBackend: Granted executor ID app-20261215132903-0006/0 on hostPort 172.21.0.9:44067 with 1 core(s), 1024.0 MiB RAM
+26/12/15 13:29:03 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42963.
+26/12/15 13:29:03 INFO NettyBlockTransferService: Server created on pyspark-notebook:42963
+26/12/15 13:29:03 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/15 13:29:03 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, pyspark-notebook, 42963, None)
+26/12/15 13:29:03 INFO BlockManagerMasterEndpoint: Registering block manager pyspark-notebook:42963 with 434.4 MiB RAM, BlockManagerId(driver, pyspark-notebook, 42963, None)
+26/12/15 13:29:03 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, pyspark-notebook, 42963, None)
+26/12/15 13:29:03 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, pyspark-notebook, 42963, None)
+26/12/15 13:29:03 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261215132903-0006/0 is now RUNNING
+26/12/15 13:29:03 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+120 lignes de profil saisonnier chargées
+26/12/15 13:29:12 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 13:29:12 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+batch 0 : 440 tests, 33 anomalie(s)
+  2026-12-15T13:18:15Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:19:17Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:20:20Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:21:22Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:22:24Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:23:26Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:24:29Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:25:31Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:26:33Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:27:35Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:28:38Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:18:16Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:19:19Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:20:21Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:21:23Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:22:25Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:23:28Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:24:30Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:25:32Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:26:35Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:27:37Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:28:39Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:18:15Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:19:18Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:20:20Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:21:22Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:22:24Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:23:27Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:24:29Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:25:31Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:26:33Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:27:36Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+  2026-12-15T13:28:38Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+batch 1 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:29:40Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:29:41Z Punta Arenas   temperature observé 14.6 attendu 9.39 -> heat_wave
+  2026-12-15T13:29:40Z Marseille      temperature observé 16.4 attendu 9.63 -> heat_wave
+batch 2 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:30:43Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:30:44Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:30:43Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 3 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:31:45Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:31:46Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:31:45Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 4 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:32:47Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:32:48Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:32:47Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 5 : 4 tests, 1 anomalie(s)
+  2026-12-15T13:33:49Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+batch 6 : 36 tests, 2 anomalie(s)
+  2026-12-15T13:33:51Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:33:50Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 7 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:34:52Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:34:53Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:34:52Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 8 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:35:54Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:35:55Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:35:54Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 9 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:36:56Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:36:57Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:36:56Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 10 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:37:58Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:38:00Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:37:58Z Marseille      temperature observé 16.3 attendu 9.63 -> heat_wave
+batch 11 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:39:01Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:39:02Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:39:01Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+batch 12 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:40:03Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:40:04Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:40:03Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+batch 13 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:41:05Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:41:07Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:41:05Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+batch 14 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:42:07Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:42:09Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:42:08Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+batch 15 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:43:10Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:43:11Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:43:10Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+batch 16 : 40 tests, 3 anomalie(s)
+  2026-12-15T13:44:12Z Paris          temperature observé 12.6 attendu 5.92 -> heat_wave
+  2026-12-15T13:44:13Z Punta Arenas   temperature observé 14.7 attendu 9.39 -> heat_wave
+  2026-12-15T13:44:12Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+batch 17 : 40 tests, 4 anomalie(s)
+  2026-12-15T13:45:14Z Paris          temperature observé 12.7 attendu 5.92 -> heat_wave
+  2026-12-15T13:45:15Z Punta Arenas   temperature observé 14.9 attendu 9.39 -> heat_wave
+  2026-12-15T13:45:14Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+  2026-12-15T13:45:15Z Madrid         temperature observé 11.9 attendu 6.75 -> heat_wave
+batch 18 : 40 tests, 4 anomalie(s)
+  2026-12-15T13:46:16Z Paris          temperature observé 12.7 attendu 5.92 -> heat_wave
+  2026-12-15T13:46:18Z Punta Arenas   temperature observé 14.9 attendu 9.39 -> heat_wave
+  2026-12-15T13:46:17Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+  2026-12-15T13:46:17Z Madrid         temperature observé 11.9 attendu 6.75 -> heat_wave
+batch 19 : 16 tests, 3 anomalie(s)
+  2026-12-15T13:47:19Z Paris          temperature observé 12.7 attendu 5.92 -> heat_wave
+  2026-12-15T13:47:19Z Marseille      temperature observé 16.1 attendu 9.63 -> heat_wave
+  2026-12-15T13:47:19Z Madrid         temperature observé 11.9 attendu 6.75 -> heat_wave
+batch 20 : 24 tests, 1 anomalie(s)
+  2026-12-15T13:47:20Z Punta Arenas   temperature observé 14.9 attendu 9.39 -> heat_wave
